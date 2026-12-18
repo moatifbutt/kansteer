@@ -1,12 +1,12 @@
 # KANSteer: Non-Linear Activation Steering in Text-to-Image Models
 
-> **Accepted at ICLR 2027** 🎉
-
-Official repository of **Beyond the Linear Representation Hypothesis: Non-Linear Activation Steering in Text-to-Image Models**.
-
 **Muhammad Atif Butt**<sup>1,2</sup>, **Paweł Skierś**<sup>3,4</sup>, **Joost van de Weijer**<sup>1,2</sup>, **Kamil Deja**<sup>3,4</sup>
 
 <sup>1</sup> Computer Vision Center, Spain &nbsp; <sup>2</sup> Universitat Autònoma de Barcelona, Spain &nbsp; <sup>3</sup> Warsaw University of Technology, Poland &nbsp; <sup>4</sup> IDEAS Research Institute, Poland
+
+> **Accepted at ICLR 2027** 🎉
+
+Official repository of **Beyond the Linear Representation Hypothesis: Non-Linear Activation Steering in Text-to-Image Models**.
 
 [![Project page](https://img.shields.io/badge/Project-Page-1f9e89.svg)](https://moatifbutt.github.io/projects/kansteer/)
 [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.06945)
