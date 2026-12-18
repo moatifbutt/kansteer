@@ -13,6 +13,8 @@ Official repository of **Beyond the Linear Representation Hypothesis: Non-Linear
 
 > 🚧 **Code will be released soon.** Star or watch this repository to be notified.
 
+<p align="center"><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4"><img src="assets/kansteer_promo.gif" alt="KANSteer sliders for seasons, building decay, dog aging and motion blur" width="540"></a><br><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4">Watch the full video</a></p>
+
 ## Overview
 
 Activation steering usually adds one fixed direction to the activations of a model. Many visual concepts do not follow a straight line in activation space, so a fixed direction tends to hold the source attribute and then jump to the target, skipping the states in between.
