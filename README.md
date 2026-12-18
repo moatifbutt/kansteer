@@ -54,11 +54,11 @@ The comparison with all baselines is on the [project page](https://moatifbutt.gi
 ## Citation
 
 ```bibtex
-@inproceedings{butt2027kansteer,
-  title     = {Beyond the Linear Representation Hypothesis: Non-Linear Activation Steering in Text-to-Image Models},
-  author    = {Butt, Muhammad Atif and Skier{\'s}, Pawe{\l} and van de Weijer, Joost and Deja, Kamil},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027}
+@article{butt2026beyond,
+  title={Beyond the Linear Representation Hypothesis: Non-Linear Activation Steering in Text-to-Image Models},
+  author={Butt, Muhammad Atif and Skier{\'s}, Pawe{\l} and Van De Weijer, Joost and Deja, Kamil},
+  journal={arXiv preprint arXiv:2610.06945},
+  year={2026}
 }
 ```
 
