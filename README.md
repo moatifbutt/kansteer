@@ -13,7 +13,7 @@ Official repository of **Beyond the Linear Representation Hypothesis: Non-Linear
 
 > 🚧 **Code will be released soon.** Star or watch this repository to be notified.
 
-<p align="center"><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4"><img src="assets/kansteer_promo.gif" alt="KANSteer sliders for seasons, building decay, dog aging and motion blur" width="540"></a><br><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4">Watch the full video</a></p>
+<p align="center"><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4"><img src="assets/kansteer_promo.gif" alt="KANSteer sliders for seasons, building decay, dog aging and facial emotion" width="540"></a><br><a href="https://github.com/moatifbutt/kansteer/blob/main/assets/kansteer_promo.mp4">Watch the full video</a></p>
 
 ## Overview
 
